@@ -24,7 +24,7 @@
   <main>
     <nav><a href="index.html">PowerBuild</a> · <a href="support.html">Support</a></nav>
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective: December 26, 2026</p>
+    <p class="updated">Effective: December 27, 2026</p>
 
     <p>PowerBuild ("we", "the app") is a strength-training app for iPhone operated by Alan Graffam. This policy describes what data we collect, how we use it, and your choices.</p>
 
@@ -39,7 +39,7 @@
       <li><strong>Nutrition and body data (Macros, optional)</strong> — if you turn on Macros: the foods you log and their amounts, saved meals and recipes, foods you create, meal check-ins, weigh-ins, and your nutrition plan (goal, activity level, meal times, targets, and optional sex, birth year, height and body-fat percentage used to estimate your calorie needs).</li>
       <li><strong>Apple Health data (optional)</strong> — if you turn on Settings → Macros → Apple Health: body weight read from Health is stored with your weigh-ins, and height, sex and birth year read from Health fill in your Macros plan and are stored with it. Food you log can be written to Health (calories, protein, carbohydrates, fat).</li>
       <li><strong>Food searches and barcodes</strong> — search words and barcodes you look up, used to find foods.</li>
-      <li><strong>Feedback (optional)</strong> — if you use Settings → Send feedback: your message, email address, user ID, app and iOS version and device model, so we can follow up. Feedback is also kept in our private issue tracker on GitHub.</li>
+      <li><strong>Feedback (optional)</strong> — if you use Settings → Send feedback: your message, email address, user ID, app and iOS version and device model, so we can follow up. Your message, the app and iOS version and the device model are also filed in our private issue tracker on GitHub, with a reference number instead of your email address or user ID.</li>
     </ul>
 
     <h2>How we use data</h2>
@@ -53,6 +53,7 @@
 
     <h2>Where data is stored</h2>
     <p>Account and workout data are stored in <a href="https://supabase.com/privacy" rel="noopener">Supabase</a> (hosted PostgreSQL and authentication), which processes data on our behalf. Data is transmitted over HTTPS.</p>
+    <p>We make a weekly backup of the database so your training isn't lost if something goes wrong. Backups are encrypted, kept in Google Drive for about 8 weeks, and then deleted. After you delete your account, your data stays in those encrypted backups until they are deleted.</p>
 
     <h2>Leaderboard</h2>
     <p>If you log qualifying lifts, your monthly estimated 1RM may appear on the global leaderboard ("The Board") under an anonymized name (for example "Lifter-3fa2c1"), never your email address. If you turn on "Show my name on the Board" in Settings, the name from your profile is shown instead.</p>
@@ -72,14 +73,16 @@
     <p>Bar speed is optional. Videos you film or choose are measured on your device and are never uploaded. A video is kept in the app only if you choose to keep it, and is added to Photos only if you save it there. The speeds measured from it are stored in your account with your workouts.</p>
     <p>Bluetooth is used only if you turn on a bar speed sensor in Settings → Bar speed, to receive rep speeds from the sensor and send it settings such as the weight to display.</p>
     <h2>Data on your device</h2>
-    <p>The app stores session tokens and local preferences (e.g. tracked lifts for charts, rest-timer sounds, Apple Health switches) using iOS UserDefaults, plus copies of your recent training and nutrition data so the app works without a signal. Changes made offline are kept on your device until they sync. This stays on your device and is removed when you delete your account.</p>
+    <p>Your sign-in session is kept in the iOS Keychain. The app's own storage on your device holds your preferences (e.g. tracked lifts for charts, rest-timer sounds, Apple Health switches), copies of your recent training and nutrition data so the app works without a signal, your bar speeds and any set videos you keep, and changes made offline until they sync.</p>
+    <p>Deleting your account in the app removes your sign-in session, those copies, your bar speeds and kept videos, and any changes that haven't synced from that device. Some preferences and small records, such as chart and sound choices, tracked lifts and which tips you've seen, stay on the device until you delete the app. Videos you saved to Photos and food written to Apple Health stay there until you delete them.</p>
 
     <h2>Third-party services</h2>
     <ul>
       <li><strong>Supabase</strong> — authentication, database, and account deletion.</li>
       <li><strong>Sign in with Apple</strong> — optional primary sign-in method governed by Apple's privacy terms.</li>
       <li><strong>Open Food Facts and USDA FoodData Central</strong> — food search and barcode lookup (search words and barcodes only).</li>
-      <li><strong>GitHub</strong> — holds feedback you send us from the app, in a private project.</li>
+      <li><strong>GitHub</strong> — holds the feedback you send us from the app, without your email address or user ID, in a private project.</li>
+      <li><strong>Google Drive</strong> — holds our encrypted database backups.</li>
       <li><strong>Apple Health</strong> — optional, only if you turn it on; governed by Apple's privacy terms.</li>
     </ul>
     <p>We do not integrate third-party analytics or advertising SDKs.</p>
@@ -91,6 +94,7 @@
     <ul>
       <li><strong>Access and update</strong> — view and edit your profile name and training preferences in Settings.</li>
       <li><strong>Delete account</strong> — Settings → Account → Delete account removes your account and associated server data. See <a href="support.html">Support</a> for steps.</li>
+      <li><strong>Feedback you sent</strong> — when you delete your account, we also blank and close the feedback you sent in our issue tracker. GitHub keeps the earlier text in the item's edit history, which only we can see. To have it removed completely, email <a href="mailto:support@powerbuild.app">support@powerbuild.app</a>, before or after you delete your account, and tell us roughly when you sent it and what it was about.</li>
       <li><strong>Contact</strong> — email <a href="mailto:support@powerbuild.app">support@powerbuild.app</a> for privacy questions or data requests.</li>
     </ul>
 
